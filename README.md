@@ -25,7 +25,7 @@ Here are some ideas to get you started:
 ---
 
 ###  About Me
-- 🌱 I’m currently working on: `Java-based Employee Management System`
+- 🌱 I’m currently learning: `DSA Basic Problems | Java features/logics & Spring Boot`
 - 👯 I’m looking to collaborate on: `Java Backend Technologies` projects
 - 💬 Ask me about: `Java`, `Core Java`, `MySQL`, `JDBC`, `JSP`,`Servlet`,`Spring Boot`
 - ⚡ Fun fact: When I’m not coding, you’ll find me exploring new destinations and staying up-to-date with the latest in tech innovation!
